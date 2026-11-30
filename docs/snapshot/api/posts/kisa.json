@@ -1,5 +1,5 @@
 {
-  "count": 175,
+  "count": 176,
   "data": [
     {
       "attachment": "Yes",
@@ -39,6 +39,19 @@
       "post_date": "2026-11-26",
       "post_number": "New",
       "title": "2026년 하반기 침해사고 정보공유 세미나 개최(12/9, 포스코타워 역삼)"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-11-30T10:01:47.755187+09:00",
+      "created_at": "2026-11-30T10:01:47.755187+09:00",
+      "hits": "31",
+      "id": 119068,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/401/form?postSeq=3809&page=1",
+      "post_date": "2026-11-25",
+      "post_number": "1573",
+      "title": "차세대 보안리더 양성(화이트햇스쿨) 제5기 신규멘토 모집"
     },
     {
       "attachment": "Yes",
@@ -2281,5 +2294,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 175
+  "total_count": 176
 }
