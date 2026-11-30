@@ -1,6 +1,32 @@
 {
-  "count": 185,
+  "count": 187,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-11-30T18:00:27.605249+09:00",
+      "created_at": "2026-11-30T18:00:27.605249+09:00",
+      "department": "혁신기획담당관",
+      "hits": "25",
+      "id": 124121,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12678",
+      "post_date": "2026-11-30",
+      "post_number": "1362",
+      "title": "개인정보위, 직원들이 직접 인공지능으로 업무 개선에 나선다"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-11-30T17:45:26.176387+09:00",
+      "created_at": "2026-11-30T17:45:26.176387+09:00",
+      "department": "혁신기획담당관",
+      "hits": "32",
+      "id": 124101,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12677",
+      "post_date": "2026-11-30",
+      "post_number": "1362",
+      "title": "개인정보위, 직원들이 직접 인공지능으로 업무 개선에 나선다"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2411,5 +2437,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 185
+  "total_count": 187
 }

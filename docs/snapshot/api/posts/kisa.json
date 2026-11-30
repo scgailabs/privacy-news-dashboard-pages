@@ -1,6 +1,19 @@
 {
-  "count": 177,
+  "count": 178,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-11-30T17:46:48.929344+09:00",
+      "created_at": "2026-11-30T17:46:48.929344+09:00",
+      "hits": "22",
+      "id": 119685,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/401/form?postSeq=3812&page=1",
+      "post_date": "2026-11-30",
+      "post_number": "New",
+      "title": "불법스팸 방지를 위한 정보통신망법 안내서(제8차 개정본)"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2307,5 +2320,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 177
+  "total_count": 178
 }
