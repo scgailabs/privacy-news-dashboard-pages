@@ -1,6 +1,26 @@
 {
-  "count": 57,
+  "count": 59,
   "data": [
+    {
+      "attachment": "Yes",
+      "collected_at": "2026-12-01T10:45:20.220980+09:00",
+      "created_at": "2026-12-01T10:45:20.220980+09:00",
+      "department": "대변인실",
+      "id": 62182,
+      "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161002&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
+      "post_date": "2026-12-01",
+      "title": "우리 아이 안전은 더 촘촘하게, 국방반도체 기술은 더 탄탄하게"
+    },
+    {
+      "attachment": "Yes",
+      "collected_at": "2026-12-01T10:45:20.220980+09:00",
+      "created_at": "2026-12-01T10:45:20.220980+09:00",
+      "department": "대변인실",
+      "id": 62181,
+      "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161003&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
+      "post_date": "2026-12-01",
+      "title": "Strengthening Safety for Children and Solidifying Foundations for Defense Semiconductor Technology"
+    },
     {
       "attachment": "Yes",
       "collected_at": "2026-11-30T11:00:20.670633+09:00",
@@ -576,5 +596,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "moleg_news",
-  "total_count": 57
+  "total_count": 59
 }
