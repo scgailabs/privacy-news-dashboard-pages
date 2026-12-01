@@ -1,6 +1,19 @@
 {
-  "count": 178,
+  "count": 179,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-01T11:31:50.687646+09:00",
+      "created_at": "2026-12-01T11:31:50.687646+09:00",
+      "hits": "10",
+      "id": 120001,
+      "is_notice": "O",
+      "link": "https://www.kisa.or.kr/401/form?postSeq=3813&page=1",
+      "post_date": "2026-12-01",
+      "post_number": "공지",
+      "title": "2026년 양자내성암호 전환 성과공유회 개최(12.9, 시그니엘 서울)"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2320,5 +2333,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 178
+  "total_count": 179
 }
