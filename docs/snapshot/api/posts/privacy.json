@@ -1,6 +1,16 @@
 {
-  "count": 38,
+  "count": 39,
   "data": [
+    {
+      "author": "관리자",
+      "bbsno": 20937,
+      "collected_at": "2026-12-01T17:32:04.246314+09:00",
+      "created_at": "2026-12-01T17:32:04.246314+09:00",
+      "id": 39,
+      "link": "https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000001&bbscttNo=20937",
+      "post_date": "2026-12-01",
+      "title": "LGU+ 휴대폰 본인확인 서비스 작업 공지 안내(12.10(목) 02:00 ~ 02:50)"
+    },
     {
       "author": "관리자",
       "bbsno": 20932,
@@ -386,5 +396,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "privacy",
-  "total_count": 38
+  "total_count": 39
 }
