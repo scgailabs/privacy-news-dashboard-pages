@@ -1,6 +1,16 @@
 {
-  "count": 61,
+  "count": 62,
   "data": [
+    {
+      "attachment": "Yes",
+      "collected_at": "2026-12-03T13:45:19.798466+09:00",
+      "created_at": "2026-12-03T13:45:19.798466+09:00",
+      "department": "법제조정총괄법제관실",
+      "id": 63121,
+      "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161093&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
+      "post_date": "2026-12-03",
+      "title": "입법의 품질, 국회와 정부가 함께 높입니다!"
+    },
     {
       "attachment": "Yes",
       "collected_at": "2026-12-03T10:15:20.867491+09:00",
@@ -616,5 +626,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "moleg_news",
-  "total_count": 61
+  "total_count": 62
 }
