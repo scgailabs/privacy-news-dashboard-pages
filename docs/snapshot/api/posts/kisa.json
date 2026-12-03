@@ -1,6 +1,19 @@
 {
-  "count": 179,
+  "count": 180,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-03T12:01:53.398732+09:00",
+      "created_at": "2026-12-03T12:01:53.398732+09:00",
+      "hits": "20",
+      "id": 121691,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/402/form?postSeq=2663&page=1",
+      "post_date": "2026-12-02",
+      "post_number": "1015",
+      "title": "인공지능(AI) 에이전트 시범 도입한 사이버 위기 대응 모의훈련, 취약점 2.1배 더 찾았다"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2333,5 +2346,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 179
+  "total_count": 180
 }
