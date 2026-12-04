@@ -1,6 +1,16 @@
 {
-  "count": 62,
+  "count": 63,
   "data": [
+    {
+      "attachment": "Yes",
+      "collected_at": "2026-12-04T16:15:21.100059+09:00",
+      "created_at": "2026-12-04T16:15:21.100059+09:00",
+      "department": "행정법제국",
+      "id": 63631,
+      "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161152&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
+      "post_date": "2026-12-04",
+      "title": "국방반도체산업 생태계 조성을 위한좋은 입법 함께 만들어 간다"
+    },
     {
       "attachment": "Yes",
       "collected_at": "2026-12-03T13:45:19.798466+09:00",
@@ -626,5 +636,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "moleg_news",
-  "total_count": 62
+  "total_count": 63
 }
