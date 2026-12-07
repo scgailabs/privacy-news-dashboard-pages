@@ -1,6 +1,19 @@
 {
-  "count": 181,
+  "count": 182,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-07T15:01:47.148644+09:00",
+      "created_at": "2026-12-07T15:01:47.148644+09:00",
+      "hits": "8",
+      "id": 125211,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/402/form?postSeq=2664&page=1",
+      "post_date": "2026-12-07",
+      "post_number": "New",
+      "title": "한국인터넷진흥원, 지능형 폐쇄회로 텔레비전(CCTV)으로 건설 현장 안전사고 예방 나선다"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2359,5 +2372,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 181
+  "total_count": 182
 }
