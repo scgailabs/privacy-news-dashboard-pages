@@ -1,5 +1,16 @@
 [
   {
+    "alert_type": "gmail",
+    "channel_type": "email",
+    "created_at": "2026-12-07T08:55:00.903082+09:00",
+    "error_detail": "",
+    "event_type": "new_posts",
+    "id": 917,
+    "job_name": "daily_digest",
+    "message": "일일 다이제스트 2건 (2026-12-04~2026-12-06) | trigger_source=scheduled",
+    "status": "sent"
+  },
+  {
     "alert_type": "discord",
     "channel_type": "news",
     "created_at": "2026-12-04T16:16:54.255510+09:00",
@@ -536,17 +547,6 @@
     "id": 868,
     "job_name": "pipc_news",
     "message": "개인정보보호위원회(보도자료) 신규 1건",
-    "status": "sent"
-  },
-  {
-    "alert_type": "gmail",
-    "channel_type": "email",
-    "created_at": "2026-11-23T08:55:00.958745+09:00",
-    "error_detail": "",
-    "event_type": "new_posts",
-    "id": 867,
-    "job_name": "daily_digest",
-    "message": "일일 다이제스트 3건 (2026-11-20~2026-11-22) | trigger_source=scheduled",
     "status": "sent"
   }
 ]
