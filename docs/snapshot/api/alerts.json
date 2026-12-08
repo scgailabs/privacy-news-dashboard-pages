@@ -1,5 +1,16 @@
 [
   {
+    "alert_type": "gmail",
+    "channel_type": "email",
+    "created_at": "2026-12-08T08:55:00.978052+09:00",
+    "error_detail": "",
+    "event_type": "new_posts",
+    "id": 922,
+    "job_name": "daily_digest",
+    "message": "일일 다이제스트 4건 (2026-12-07~2026-12-07) | trigger_source=scheduled",
+    "status": "sent"
+  },
+  {
     "alert_type": "discord",
     "channel_type": "news",
     "created_at": "2026-12-07T15:01:52.610654+09:00",
@@ -536,17 +547,6 @@
     "id": 873,
     "job_name": "kisa_notice",
     "message": "KISA(공지사항) 신규 1건",
-    "status": "sent"
-  },
-  {
-    "alert_type": "discord",
-    "channel_type": "news",
-    "created_at": "2026-11-23T18:02:12.195380+09:00",
-    "error_detail": "",
-    "event_type": "new_posts",
-    "id": 872,
-    "job_name": "pipc_notice",
-    "message": "개인정보보호위원회(공지사항) 신규 1건",
     "status": "sent"
   }
 ]
