@@ -1,6 +1,19 @@
 {
-  "count": 183,
+  "count": 184,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-08T18:16:36.921935+09:00",
+      "created_at": "2026-12-08T18:16:36.921935+09:00",
+      "hits": "7",
+      "id": 126281,
+      "is_notice": "O",
+      "link": "https://www.kisa.or.kr/401/form?postSeq=3815&page=1",
+      "post_date": "2026-12-08",
+      "post_number": "공지",
+      "title": "2027년 사이버보안 특화 AI 모델 연계 사업 설명회 개최('26.12.15. 한국프레스센터)"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2385,5 +2398,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 183
+  "total_count": 184
 }
