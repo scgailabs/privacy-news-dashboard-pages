@@ -1,6 +1,16 @@
 {
-  "count": 64,
+  "count": 65,
   "data": [
+    {
+      "attachment": "Yes",
+      "collected_at": "2026-12-09T15:15:18.975825+09:00",
+      "created_at": "2026-12-09T15:15:18.975825+09:00",
+      "department": "법령정비총괄과",
+      "id": 65641,
+      "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161354&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
+      "post_date": "2026-12-09",
+      "title": "법제처, 중소기업의 발목을 잡는 규제, 현장에서 듣고 개선한다"
+    },
     {
       "attachment": "Yes",
       "collected_at": "2026-12-07T14:30:20.079520+09:00",
@@ -646,5 +656,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "moleg_news",
-  "total_count": 64
+  "total_count": 65
 }
