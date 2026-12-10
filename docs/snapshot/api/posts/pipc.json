@@ -1,6 +1,45 @@
 {
-  "count": 190,
+  "count": 193,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-10T14:01:11.221502+09:00",
+      "created_at": "2026-12-10T14:01:11.221502+09:00",
+      "department": "범정부 마이데이터추진단",
+      "hits": "16",
+      "id": 132012,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12703",
+      "post_date": "2026-12-10",
+      "post_number": "404",
+      "title": "개인정보보호위원회 개인정보관리 전문기관 지정 공고(공고 제2026-156호)"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-10T14:01:11.221502+09:00",
+      "created_at": "2026-12-10T14:01:11.221502+09:00",
+      "department": "범정부 마이데이터추진단",
+      "hits": "17",
+      "id": 132011,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12704",
+      "post_date": "2026-12-10",
+      "post_number": "405",
+      "title": "개인정보보호위원회 개인정보관리 전문기관 지정 공고(공고 제2026-157호)"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-10T14:00:27.835136+09:00",
+      "created_at": "2026-12-10T14:00:27.835136+09:00",
+      "department": "신기술개인정보과",
+      "hits": "5",
+      "id": 132001,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12702",
+      "post_date": "2026-12-10",
+      "post_number": "1366",
+      "title": "개인정보위, 현장 전문가와 함께 긴급 기술지원체계 본격 가동"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2476,5 +2515,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 190
+  "total_count": 193
 }

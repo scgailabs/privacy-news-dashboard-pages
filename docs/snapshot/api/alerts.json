@@ -2,6 +2,28 @@
   {
     "alert_type": "discord",
     "channel_type": "news",
+    "created_at": "2026-12-10T14:01:56.004460+09:00",
+    "error_detail": "",
+    "event_type": "new_posts",
+    "id": 932,
+    "job_name": "pipc_news",
+    "message": "개인정보보호위원회(보도자료) 신규 1건",
+    "status": "sent"
+  },
+  {
+    "alert_type": "discord",
+    "channel_type": "news",
+    "created_at": "2026-12-10T14:01:55.996254+09:00",
+    "error_detail": "",
+    "event_type": "new_posts",
+    "id": 931,
+    "job_name": "pipc_notice",
+    "message": "개인정보보호위원회(공지사항) 신규 2건",
+    "status": "sent"
+  },
+  {
+    "alert_type": "discord",
+    "channel_type": "news",
     "created_at": "2026-12-10T13:16:51.323306+09:00",
     "error_detail": "",
     "event_type": "new_posts",
@@ -525,28 +547,6 @@
     "id": 883,
     "job_name": "kisa_notice",
     "message": "KISA(공지사항) 신규 1건",
-    "status": "sent"
-  },
-  {
-    "alert_type": "discord",
-    "channel_type": "news",
-    "created_at": "2026-11-25T15:02:05.745384+09:00",
-    "error_detail": "",
-    "event_type": "new_posts",
-    "id": 882,
-    "job_name": "moleg_news",
-    "message": "법제처(보도자료) 신규 1건",
-    "status": "sent"
-  },
-  {
-    "alert_type": "discord",
-    "channel_type": "news",
-    "created_at": "2026-11-25T14:32:06.563643+09:00",
-    "error_detail": "",
-    "event_type": "new_posts",
-    "id": 881,
-    "job_name": "moleg_news",
-    "message": "법제처(보도자료) 신규 1건",
     "status": "sent"
   }
 ]
