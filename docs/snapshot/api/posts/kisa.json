@@ -1,6 +1,19 @@
 {
-  "count": 184,
+  "count": 185,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-10T09:31:48.075512+09:00",
+      "created_at": "2026-12-10T09:31:48.075512+09:00",
+      "hits": "1",
+      "id": 127231,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/402/form?postSeq=2666&page=1",
+      "post_date": "2026-12-10",
+      "post_number": "New",
+      "title": "“사이버보안 특화 인공지능(AI) 모델, 본격적인 경쟁력 확보 나선다”"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2398,5 +2411,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 184
+  "total_count": 185
 }

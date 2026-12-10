@@ -1,6 +1,19 @@
 {
-  "count": 189,
+  "count": 190,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-10T10:00:26.617603+09:00",
+      "created_at": "2026-12-10T10:00:26.617603+09:00",
+      "department": "조사3팀",
+      "hits": "6",
+      "id": 131681,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12700",
+      "post_date": "2026-12-10",
+      "post_number": "1366",
+      "title": "개인정보위, 초등교사 개인정보 유출한 ‘아이스크림미디어’ 제재"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2463,5 +2476,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 189
+  "total_count": 190
 }
