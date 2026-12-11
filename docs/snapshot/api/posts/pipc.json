@@ -1,6 +1,32 @@
 {
-  "count": 195,
+  "count": 197,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-11T16:46:07.567064+09:00",
+      "created_at": "2026-12-11T16:46:07.567064+09:00",
+      "department": "범정부 마이데이터추진단",
+      "hits": "12",
+      "id": 133052,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12713",
+      "post_date": "2026-12-11",
+      "post_number": "408",
+      "title": "본인전송요구 전송자 정보 활용 수요 조사(12.11.~31.) 안내"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-11T16:46:07.567064+09:00",
+      "created_at": "2026-12-11T16:46:07.567064+09:00",
+      "department": "신기술개인정보과",
+      "hits": "1",
+      "id": 133051,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12714",
+      "post_date": "2026-12-11",
+      "post_number": "공지",
+      "title": "개인정보 보호 기술지원 신청 안내"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2541,5 +2567,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 195
+  "total_count": 197
 }
