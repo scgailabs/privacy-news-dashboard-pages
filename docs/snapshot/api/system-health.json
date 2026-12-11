@@ -25,45 +25,45 @@
   "heartbeats": [
     {
       "detail": "heartbeat",
-      "id": 233799,
+      "id": 233859,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Fri, 11 Dec 2026 13:19:29 GMT"
+      "updated_at": "Fri, 11 Dec 2026 14:19:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 233798,
+      "id": 233858,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Fri, 11 Dec 2026 13:18:29 GMT"
+      "updated_at": "Fri, 11 Dec 2026 14:18:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 233797,
+      "id": 233857,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Fri, 11 Dec 2026 13:17:29 GMT"
+      "updated_at": "Fri, 11 Dec 2026 14:17:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 233796,
+      "id": 233856,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Fri, 11 Dec 2026 13:16:29 GMT"
+      "updated_at": "Fri, 11 Dec 2026 14:16:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 233795,
+      "id": 233855,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Fri, 11 Dec 2026 13:15:29 GMT"
+      "updated_at": "Fri, 11 Dec 2026 14:15:29 GMT"
     }
   ],
   "selenium": "ready",
-  "timestamp": "2026-12-11T22:20:00.331911"
+  "timestamp": "2026-12-11T23:20:00.346576"
 }
