@@ -1,6 +1,19 @@
 {
-  "count": 198,
+  "count": 199,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-14T10:30:27.305890+09:00",
+      "created_at": "2026-12-14T10:30:27.305890+09:00",
+      "department": "개인정보보호정책과",
+      "hits": "17",
+      "id": 135099,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12715",
+      "post_date": "2026-12-14",
+      "post_number": "1370",
+      "title": "“민-관이 함께 긴급대응으로 위기 헤쳐 나가자”, 개인정보위원장 - 플랫폼 최고경영자(CEO) 만나"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2580,5 +2593,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 198
+  "total_count": 199
 }
