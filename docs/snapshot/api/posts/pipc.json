@@ -1,6 +1,19 @@
 {
-  "count": 199,
+  "count": 200,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-14T14:00:31.211900+09:00",
+      "created_at": "2026-12-14T14:00:31.211900+09:00",
+      "department": "조사2과",
+      "hits": "30",
+      "id": 135395,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12711",
+      "post_date": "2026-12-14",
+      "post_number": "1368",
+      "title": "온라인 개인정보 불법유통 대응에 앞장, 6개월간의 대학생 모니터링단 활동 마무리"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2593,5 +2606,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 199
+  "total_count": 200
 }
