@@ -1,6 +1,19 @@
 {
-  "count": 202,
+  "count": 203,
   "data": [
+    {
+      "attachment": "No",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-15T16:46:07.499389+09:00",
+      "created_at": "2026-12-15T16:46:07.499389+09:00",
+      "department": "법무감사담당관",
+      "hits": "18",
+      "id": 136462,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12737",
+      "post_date": "2026-12-15",
+      "post_number": "공지",
+      "title": "2026년 개인정보위 종합청렴도 평가 결과 공개"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2632,5 +2645,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 202
+  "total_count": 203
 }
