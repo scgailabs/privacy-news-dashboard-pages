@@ -1,6 +1,19 @@
 {
-  "count": 203,
+  "count": 204,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-16T10:00:26.342701+09:00",
+      "created_at": "2026-12-16T10:00:26.342701+09:00",
+      "department": "인프라표준화팀",
+      "hits": "6",
+      "id": 136746,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12734",
+      "post_date": "2026-12-16",
+      "post_number": "1373",
+      "title": "‘내 개인정보, 내가 확인하고 관리한다!’ 개인정보위, 「마이데이터 CHECK DAY」 추진"
+    },
     {
       "attachment": "No",
       "board_type": "공지사항",
@@ -2645,5 +2658,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 203
+  "total_count": 204
 }
