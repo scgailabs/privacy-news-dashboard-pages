@@ -1,6 +1,19 @@
 {
-  "count": 206,
+  "count": 207,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-17T10:00:27.246268+09:00",
+      "created_at": "2026-12-17T10:00:27.246268+09:00",
+      "department": "혁신기획담당관",
+      "hits": "10",
+      "id": 137607,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12738",
+      "post_date": "2026-12-17",
+      "post_number": "1375",
+      "title": "개인정보위, 정부혁신 TF 구성 및 국민제안 창구 운영"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2684,5 +2697,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 206
+  "total_count": 207
 }
