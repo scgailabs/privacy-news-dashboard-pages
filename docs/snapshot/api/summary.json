@@ -1,24 +1,24 @@
 {
   "kisa": {
     "display_name": "KISA",
-    "last_collected": "2026-12-10T15:01:42.700766+09:00",
+    "last_collected": "2026-12-17T12:01:39.117403+09:00",
     "last_success": null,
-    "latest_post_date": "2026-12-10",
-    "total_count": 187
+    "latest_post_date": "2026-12-17",
+    "total_count": 188
   },
   "moleg_legis": {
     "display_name": "법제처(입법예고)",
     "last_collected": "2026-12-15T08:30:11.794232+09:00",
-    "last_success": "2026-12-17T11:15:11.382476+09:00",
+    "last_success": "2026-12-17T12:15:11.906502+09:00",
     "latest_post_date": "2026-12-15",
     "total_count": 15
   },
   "moleg_news": {
     "display_name": "법제처(보도자료)",
-    "last_collected": "2026-12-15T17:00:19.024525+09:00",
-    "last_success": "2026-12-17T11:15:20.475952+09:00",
-    "latest_post_date": "2026-12-15",
-    "total_count": 66
+    "last_collected": "2026-12-17T11:45:18.678325+09:00",
+    "last_success": "2026-12-17T12:15:20.330328+09:00",
+    "latest_post_date": "2026-12-17",
+    "total_count": 67
   },
   "pipc": {
     "display_name": "개인정보보호위원회",
@@ -30,7 +30,7 @@
   "privacy": {
     "display_name": "개인정보포털",
     "last_collected": "2026-12-07T14:01:49.831553+09:00",
-    "last_success": "2026-12-17T11:16:45.095336+09:00",
+    "last_success": "2026-12-17T12:16:45.401535+09:00",
     "latest_post_date": "2026-12-07",
     "total_count": 40
   }
