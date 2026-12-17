@@ -1,6 +1,19 @@
 {
-  "count": 207,
+  "count": 208,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-17T14:00:27.132538+09:00",
+      "created_at": "2026-12-17T14:00:27.132538+09:00",
+      "department": "신기술개인정보과",
+      "hits": "11",
+      "id": 137943,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739",
+      "post_date": "2026-12-17",
+      "post_number": "1375",
+      "title": "인공지능·양자컴퓨팅 시대, 개인정보 현안을 기술 전문가들과 함께 풀어간다"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2697,5 +2710,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 207
+  "total_count": 208
 }
