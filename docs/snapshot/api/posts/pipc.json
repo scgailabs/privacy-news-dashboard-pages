@@ -1,6 +1,19 @@
 {
-  "count": 209,
+  "count": 210,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-18T16:00:26.026127+09:00",
+      "created_at": "2026-12-18T16:00:26.026127+09:00",
+      "department": "신기술개인정보과",
+      "hits": "6",
+      "id": 138972,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12742",
+      "post_date": "2026-12-18",
+      "post_number": "1378",
+      "title": "「스마트 글래스 개인정보 보호 안내서」 공개"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2723,5 +2736,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 209
+  "total_count": 210
 }

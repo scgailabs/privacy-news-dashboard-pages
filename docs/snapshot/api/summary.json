@@ -9,28 +9,28 @@
   "moleg_legis": {
     "display_name": "법제처(입법예고)",
     "last_collected": "2026-12-15T08:30:11.794232+09:00",
-    "last_success": "2026-12-18T15:15:11.518402+09:00",
+    "last_success": "2026-12-18T16:15:11.002333+09:00",
     "latest_post_date": "2026-12-15",
     "total_count": 15
   },
   "moleg_news": {
     "display_name": "법제처(보도자료)",
     "last_collected": "2026-12-17T17:15:20.236937+09:00",
-    "last_success": "2026-12-18T15:15:20.617437+09:00",
+    "last_success": "2026-12-18T16:15:18.388420+09:00",
     "latest_post_date": "2026-12-17",
     "total_count": 68
   },
   "pipc": {
     "display_name": "개인정보보호위원회",
-    "last_collected": "2026-12-18T09:30:26.154888+09:00",
+    "last_collected": "2026-12-18T16:00:26.026127+09:00",
     "last_success": null,
     "latest_post_date": "2026-12-18",
-    "total_count": 209
+    "total_count": 210
   },
   "privacy": {
     "display_name": "개인정보포털",
     "last_collected": "2026-12-07T14:01:49.831553+09:00",
-    "last_success": "2026-12-18T15:16:38.635927+09:00",
+    "last_success": "2026-12-18T16:16:34.878958+09:00",
     "latest_post_date": "2026-12-07",
     "total_count": 40
   }
