@@ -1,22 +1,22 @@
 {
   "kisa": {
     "display_name": "KISA",
-    "last_collected": "2026-12-17T12:01:39.117403+09:00",
+    "last_collected": "2026-12-18T08:31:24.743368+09:00",
     "last_success": null,
     "latest_post_date": "2026-12-17",
-    "total_count": 188
+    "total_count": 191
   },
   "moleg_legis": {
     "display_name": "법제처(입법예고)",
     "last_collected": "2026-12-15T08:30:11.794232+09:00",
-    "last_success": "2026-12-17T18:30:11.849774+09:00",
+    "last_success": "2026-12-18T09:15:11.675494+09:00",
     "latest_post_date": "2026-12-15",
     "total_count": 15
   },
   "moleg_news": {
     "display_name": "법제처(보도자료)",
     "last_collected": "2026-12-17T17:15:20.236937+09:00",
-    "last_success": "2026-12-17T18:30:19.217383+09:00",
+    "last_success": "2026-12-18T09:15:19.354809+09:00",
     "latest_post_date": "2026-12-17",
     "total_count": 68
   },
@@ -30,7 +30,7 @@
   "privacy": {
     "display_name": "개인정보포털",
     "last_collected": "2026-12-07T14:01:49.831553+09:00",
-    "last_success": "2026-12-17T18:31:43.901501+09:00",
+    "last_success": "2026-12-18T09:16:39.400000+09:00",
     "latest_post_date": "2026-12-07",
     "total_count": 40
   }
