@@ -1,6 +1,19 @@
 {
-  "count": 191,
+  "count": 192,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-18T09:31:35.388894+09:00",
+      "created_at": "2026-12-18T09:31:35.388894+09:00",
+      "hits": "20",
+      "id": 133791,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/402/form?postSeq=2669&page=1",
+      "post_date": "2026-12-18",
+      "post_number": "New",
+      "title": "한국인터넷진흥원, 8개 산업 현장에 소프트웨어 공급망 보안 이식"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2489,5 +2502,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 191
+  "total_count": 192
 }
