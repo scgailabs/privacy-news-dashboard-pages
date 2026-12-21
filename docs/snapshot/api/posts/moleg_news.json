@@ -1,6 +1,16 @@
 {
-  "count": 69,
+  "count": 70,
   "data": [
+    {
+      "attachment": "Yes",
+      "collected_at": "2026-12-21T17:15:20.442683+09:00",
+      "created_at": "2026-12-21T17:15:20.442683+09:00",
+      "department": "법제정책총괄과",
+      "id": 70641,
+      "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161921&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
+      "post_date": "2026-12-21",
+      "title": "법제처, 국민의 삶 바꾸는2026년 적극행정 법제 우수사례 8건 선정"
+    },
     {
       "attachment": "Yes",
       "collected_at": "2026-12-21T16:00:20.666548+09:00",
@@ -696,5 +706,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "moleg_news",
-  "total_count": 69
+  "total_count": 70
 }
