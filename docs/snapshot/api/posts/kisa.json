@@ -1,6 +1,19 @@
 {
-  "count": 192,
+  "count": 193,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-21T08:31:33.797132+09:00",
+      "created_at": "2026-12-21T08:31:33.797132+09:00",
+      "hits": "68",
+      "id": 136171,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/402/form?postSeq=2670&page=1",
+      "post_date": "2026-12-18",
+      "post_number": "1022",
+      "title": "한국인터넷진흥원, ‘인공지능 기반 사이버 보안관제 자동화’ 기술로 국가연구개발 우수성과 100선 선정"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2502,5 +2515,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 192
+  "total_count": 193
 }
