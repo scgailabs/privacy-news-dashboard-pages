@@ -5,11 +5,11 @@
       "status": "never"
     },
     "moleg_legis": {
-      "last_run": "2026-12-21T12:15:11.463939+09:00",
+      "last_run": "2026-12-21T13:15:11.565997+09:00",
       "status": "success"
     },
     "moleg_news": {
-      "last_run": "2026-12-21T12:15:19.070089+09:00",
+      "last_run": "2026-12-21T13:15:20.257937+09:00",
       "status": "success"
     },
     "pipc": {
@@ -17,7 +17,7 @@
       "status": "never"
     },
     "privacy": {
-      "last_run": "2026-12-21T12:16:36.701251+09:00",
+      "last_run": "2026-12-21T13:16:38.321384+09:00",
       "status": "success"
     }
   },
@@ -25,45 +25,45 @@
   "heartbeats": [
     {
       "detail": "heartbeat",
-      "id": 247599,
+      "id": 247659,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Mon, 21 Dec 2026 03:19:29 GMT"
+      "updated_at": "Mon, 21 Dec 2026 04:19:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 247598,
+      "id": 247658,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Mon, 21 Dec 2026 03:18:29 GMT"
+      "updated_at": "Mon, 21 Dec 2026 04:18:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 247597,
+      "id": 247657,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Mon, 21 Dec 2026 03:17:29 GMT"
+      "updated_at": "Mon, 21 Dec 2026 04:17:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 247596,
+      "id": 247656,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Mon, 21 Dec 2026 03:16:29 GMT"
+      "updated_at": "Mon, 21 Dec 2026 04:16:29 GMT"
     },
     {
       "detail": "heartbeat",
-      "id": 247595,
+      "id": 247655,
       "job_name": "",
       "service_name": "privacy-news-crawler",
       "status": "alive",
-      "updated_at": "Mon, 21 Dec 2026 03:15:29 GMT"
+      "updated_at": "Mon, 21 Dec 2026 04:15:29 GMT"
     }
   ],
   "selenium": "ready",
-  "timestamp": "2026-12-21T12:20:00.345607"
+  "timestamp": "2026-12-21T13:20:00.351126"
 }
