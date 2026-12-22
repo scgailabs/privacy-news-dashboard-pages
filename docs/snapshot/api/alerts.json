@@ -1,5 +1,16 @@
 [
   {
+    "alert_type": "discord",
+    "channel_type": "news",
+    "created_at": "2026-12-22T10:01:39.765672+09:00",
+    "error_detail": "",
+    "event_type": "new_posts",
+    "id": 969,
+    "job_name": "pipc_news",
+    "message": "개인정보보호위원회(보도자료) 신규 1건",
+    "status": "sent"
+  },
+  {
     "alert_type": "gmail",
     "channel_type": "email",
     "created_at": "2026-12-22T08:55:00.961634+09:00",
@@ -536,17 +547,6 @@
     "id": 920,
     "job_name": "moleg_news",
     "message": "법제처(보도자료) 신규 1건",
-    "status": "sent"
-  },
-  {
-    "alert_type": "discord",
-    "channel_type": "news",
-    "created_at": "2026-12-07T14:01:52.318352+09:00",
-    "error_detail": "",
-    "event_type": "new_posts",
-    "id": 919,
-    "job_name": "privacy",
-    "message": "개인정보포털 신규 1건",
     "status": "sent"
   }
 ]
