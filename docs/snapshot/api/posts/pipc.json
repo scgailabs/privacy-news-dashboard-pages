@@ -1,6 +1,19 @@
 {
-  "count": 212,
+  "count": 213,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-22T12:00:27.806004+09:00",
+      "created_at": "2026-12-22T12:00:27.806004+09:00",
+      "department": "조사총괄과",
+      "hits": "10",
+      "id": 141943,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12747",
+      "post_date": "2026-12-22",
+      "post_number": "1382",
+      "title": "퇴직공무원 전문성으로 개인정보 지킨 10개월, ‘개인정보 안전 지킴이’ 해단식 개최"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2762,5 +2775,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 212
+  "total_count": 213
 }

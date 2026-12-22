@@ -1,6 +1,19 @@
 {
-  "count": 193,
+  "count": 194,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-22T12:01:36.146188+09:00",
+      "created_at": "2026-12-22T12:01:36.146188+09:00",
+      "hits": "17",
+      "id": 137271,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/402/form?postSeq=2671&page=1",
+      "post_date": "2026-12-22",
+      "post_number": "New",
+      "title": "국인터넷진흥원, 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수 사례집 첫 발간"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2515,5 +2528,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 193
+  "total_count": 194
 }
