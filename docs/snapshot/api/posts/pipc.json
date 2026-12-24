@@ -1,6 +1,19 @@
 {
-  "count": 215,
+  "count": 216,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-24T08:31:06.412545+09:00",
+      "created_at": "2026-12-24T08:31:06.412545+09:00",
+      "department": "조사1과",
+      "hits": "308",
+      "id": 143313,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12758",
+      "post_date": "2026-12-24",
+      "post_number": "410",
+      "title": "「개인정보 다크패턴 사례집」 초안 공개 및 의견수렴"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2801,5 +2814,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 215
+  "total_count": 216
 }
