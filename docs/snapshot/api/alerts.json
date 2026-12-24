@@ -2,6 +2,17 @@
   {
     "alert_type": "discord",
     "channel_type": "news",
+    "created_at": "2026-12-24T13:16:46.748677+09:00",
+    "error_detail": "",
+    "event_type": "new_posts",
+    "id": 980,
+    "job_name": "kisa_notice",
+    "message": "KISA(공지사항) 신규 1건",
+    "status": "sent"
+  },
+  {
+    "alert_type": "discord",
+    "channel_type": "news",
     "created_at": "2026-12-24T10:01:44.034371+09:00",
     "error_detail": "",
     "event_type": "new_posts",
@@ -536,17 +547,6 @@
     "id": 931,
     "job_name": "pipc_notice",
     "message": "개인정보보호위원회(공지사항) 신규 2건",
-    "status": "sent"
-  },
-  {
-    "alert_type": "discord",
-    "channel_type": "news",
-    "created_at": "2026-12-10T13:16:51.323306+09:00",
-    "error_detail": "",
-    "event_type": "new_posts",
-    "id": 930,
-    "job_name": "kisa_notice",
-    "message": "KISA(공지사항) 신규 1건",
     "status": "sent"
   }
 ]

@@ -1,6 +1,19 @@
 {
-  "count": 194,
+  "count": 195,
   "data": [
+    {
+      "attachment": "No",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-24T13:16:30.609288+09:00",
+      "created_at": "2026-12-24T13:16:30.609288+09:00",
+      "hits": "25",
+      "id": 139005,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/401/form?postSeq=3821&page=1",
+      "post_date": "2026-12-24",
+      "post_number": "New",
+      "title": "KISA에게 바란다, 국민이 함께하는 '모두의 KISA' 공모전 수상자 발표"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2528,5 +2541,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 194
+  "total_count": 195
 }
