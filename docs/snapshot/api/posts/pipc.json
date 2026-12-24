@@ -1,6 +1,32 @@
 {
-  "count": 216,
+  "count": 218,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-24T10:00:28.833385+09:00",
+      "created_at": "2026-12-24T10:00:28.833385+09:00",
+      "department": "조사1과",
+      "hits": "10",
+      "id": 143424,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12759",
+      "post_date": "2026-12-24",
+      "post_number": "1383",
+      "title": "개인정보위, 안전조치 의무 위반한 델인터내셔널에 6억 3,400만 원 과징금 부과"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-24T10:00:28.833385+09:00",
+      "created_at": "2026-12-24T10:00:28.833385+09:00",
+      "department": "개인정보보호정책과",
+      "hits": "6",
+      "id": 143423,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760",
+      "post_date": "2026-12-24",
+      "post_number": "1384",
+      "title": "아동‧청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2814,5 +2840,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 216
+  "total_count": 218
 }
