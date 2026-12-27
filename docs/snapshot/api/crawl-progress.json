@@ -1,79 +1,79 @@
 [
   {
-    "completed_at": "2026-12-27T09:16:41.282458+09:00",
+    "completed_at": "2026-12-27T10:16:38.724138+09:00",
     "current_step": 1,
     "id": 7,
     "job_name": "kisa_news",
     "message": "10건 수집, 0건 신규",
-    "started_at": "2026-12-27T09:16:33.813380+09:00",
+    "started_at": "2026-12-27T10:16:31.334325+09:00",
     "status": "completed",
     "total_steps": 1,
-    "updated_at": "2026-12-27T09:16:41.282458+09:00"
+    "updated_at": "2026-12-27T10:16:38.724138+09:00"
   },
   {
-    "completed_at": "2026-12-27T09:16:31.792558+09:00",
+    "completed_at": "2026-12-27T10:16:29.312266+09:00",
     "current_step": 1,
     "id": 6,
     "job_name": "kisa_notice",
     "message": "10건 수집, 0건 신규",
-    "started_at": "2026-12-27T09:16:10.845583+09:00",
+    "started_at": "2026-12-27T10:16:08.252805+09:00",
     "status": "completed",
     "total_steps": 1,
-    "updated_at": "2026-12-27T09:16:31.792558+09:00"
+    "updated_at": "2026-12-27T10:16:29.312266+09:00"
   },
   {
-    "completed_at": "2026-12-27T09:15:11.716047+09:00",
+    "completed_at": "2026-12-27T10:15:11.228827+09:00",
     "current_step": 1,
     "id": 2,
     "job_name": "moleg_legis",
     "message": "10건 수집, 0건 신규",
-    "started_at": "2026-12-27T09:15:00.414326+09:00",
+    "started_at": "2026-12-27T10:15:00.408780+09:00",
     "status": "completed",
     "total_steps": 1,
-    "updated_at": "2026-12-27T09:15:11.716047+09:00"
+    "updated_at": "2026-12-27T10:15:11.228827+09:00"
   },
   {
-    "completed_at": "2026-12-27T09:15:20.882536+09:00",
+    "completed_at": "2026-12-27T10:15:20.038056+09:00",
     "current_step": 1,
     "id": 1,
     "job_name": "moleg_news",
     "message": "10건 수집, 0건 신규",
-    "started_at": "2026-12-27T09:15:13.738605+09:00",
+    "started_at": "2026-12-27T10:15:13.250809+09:00",
     "status": "completed",
     "total_steps": 1,
-    "updated_at": "2026-12-27T09:15:20.882536+09:00"
+    "updated_at": "2026-12-27T10:15:20.038056+09:00"
   },
   {
-    "completed_at": "2026-12-27T09:15:27.175036+09:00",
+    "completed_at": "2026-12-27T10:15:26.117639+09:00",
     "current_step": 1,
     "id": 3,
     "job_name": "pipc_news",
     "message": "10건 수집, 0건 신규",
-    "started_at": "2026-12-27T09:15:22.904736+09:00",
+    "started_at": "2026-12-27T10:15:22.060228+09:00",
     "status": "completed",
     "total_steps": 1,
-    "updated_at": "2026-12-27T09:15:27.175036+09:00"
+    "updated_at": "2026-12-27T10:15:26.117639+09:00"
   },
   {
-    "completed_at": "2026-12-27T09:16:08.294295+09:00",
+    "completed_at": "2026-12-27T10:16:05.746649+09:00",
     "current_step": 1,
     "id": 4,
     "job_name": "pipc_notice",
     "message": "10건 수집, 0건 신규",
-    "started_at": "2026-12-27T09:15:29.197999+09:00",
+    "started_at": "2026-12-27T10:15:28.140213+09:00",
     "status": "completed",
     "total_steps": 1,
-    "updated_at": "2026-12-27T09:16:08.294295+09:00"
+    "updated_at": "2026-12-27T10:16:05.746649+09:00"
   },
   {
-    "completed_at": "2026-12-27T09:16:44.091410+09:00",
+    "completed_at": "2026-12-27T10:16:41.446570+09:00",
     "current_step": 1,
     "id": 5,
     "job_name": "privacy",
     "message": "신규 데이터 없음",
-    "started_at": "2026-12-27T09:16:43.824959+09:00",
+    "started_at": "2026-12-27T10:16:41.150350+09:00",
     "status": "completed",
     "total_steps": 1,
-    "updated_at": "2026-12-27T09:16:44.091410+09:00"
+    "updated_at": "2026-12-27T10:16:41.446570+09:00"
   }
 ]
