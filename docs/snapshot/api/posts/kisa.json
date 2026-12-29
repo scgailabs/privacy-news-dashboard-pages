@@ -1,6 +1,19 @@
 {
-  "count": 195,
+  "count": 196,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-29T14:16:22.629415+09:00",
+      "created_at": "2026-12-29T14:16:22.629415+09:00",
+      "hits": "55",
+      "id": 143181,
+      "is_notice": "O",
+      "link": "https://www.kisa.or.kr/401/form?postSeq=3822&page=1",
+      "post_date": "2026-12-29",
+      "post_number": "공지",
+      "title": "2027년 사이버보안 데이터 확보·공급 지원사업 사업조정위원회 위원 모집(~1. 6.(수), 11시까지)"
+    },
     {
       "attachment": "No",
       "board_type": "공지사항",
@@ -2541,5 +2554,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 195
+  "total_count": 196
 }

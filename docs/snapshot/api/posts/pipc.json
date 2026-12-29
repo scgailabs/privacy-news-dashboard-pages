@@ -1,6 +1,19 @@
 {
-  "count": 222,
+  "count": 223,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-29T14:15:25.413534+09:00",
+      "created_at": "2026-12-29T14:15:25.413534+09:00",
+      "department": "혁신기획담당관",
+      "hits": "30",
+      "id": 147863,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12771",
+      "post_date": "2026-12-29",
+      "post_number": "1387",
+      "title": "개인정보위, 업무혁신에 기여한 직원 대상 올해의 최고성과 선정"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2892,5 +2905,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 222
+  "total_count": 223
 }
