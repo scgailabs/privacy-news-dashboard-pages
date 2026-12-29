@@ -1,6 +1,32 @@
 {
-  "count": 220,
+  "count": 222,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-29T11:15:26.394842+09:00",
+      "created_at": "2026-12-29T11:15:26.394842+09:00",
+      "department": "자율보호정책과",
+      "hits": "49",
+      "id": 147623,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12770",
+      "post_date": "2026-12-29",
+      "post_number": "1386",
+      "title": "공공부문 개인정보 보호 전담인력 402명 확충, 전담인력 두 배로 늘었다"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-29T11:01:07.401442+09:00",
+      "created_at": "2026-12-29T11:01:07.401442+09:00",
+      "department": "개인정보보호정책과",
+      "hits": "8",
+      "id": 147613,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12769",
+      "post_date": "2026-12-29",
+      "post_number": "412",
+      "title": "「인공지능기술 개발을 위한 개인정보 처리의 특례 운영규정」 제정고시안 행정예고"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2866,5 +2892,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 220
+  "total_count": 222
 }
