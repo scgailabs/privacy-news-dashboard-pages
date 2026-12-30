@@ -1,6 +1,19 @@
 {
-  "count": 228,
+  "count": 229,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-30T18:01:10.108793+09:00",
+      "created_at": "2026-12-30T18:01:10.108793+09:00",
+      "department": "운영지원과",
+      "hits": "13",
+      "id": 148993,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12783",
+      "post_date": "2026-12-30",
+      "post_number": "415",
+      "title": "2027년도 정부포상 수요조사 계획(안) 공개검"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2970,5 +2983,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 228
+  "total_count": 229
 }

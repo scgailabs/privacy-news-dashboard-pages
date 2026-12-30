@@ -2,6 +2,17 @@
   {
     "alert_type": "discord",
     "channel_type": "news",
+    "created_at": "2026-12-30T18:01:43.617138+09:00",
+    "error_detail": "",
+    "event_type": "new_posts",
+    "id": 999,
+    "job_name": "pipc_notice",
+    "message": "개인정보보호위원회(공지사항) 신규 1건",
+    "status": "sent"
+  },
+  {
+    "alert_type": "discord",
+    "channel_type": "news",
     "created_at": "2026-12-30T16:46:41.519997+09:00",
     "error_detail": "",
     "event_type": "new_posts",
@@ -534,17 +545,6 @@
     "error_detail": "",
     "event_type": "new_posts",
     "id": 950,
-    "job_name": "pipc_news",
-    "message": "개인정보보호위원회(보도자료) 신규 1건",
-    "status": "sent"
-  },
-  {
-    "alert_type": "discord",
-    "channel_type": "news",
-    "created_at": "2026-12-16T10:01:46.509652+09:00",
-    "error_detail": "",
-    "event_type": "new_posts",
-    "id": 949,
     "job_name": "pipc_news",
     "message": "개인정보보호위원회(보도자료) 신규 1건",
     "status": "sent"
