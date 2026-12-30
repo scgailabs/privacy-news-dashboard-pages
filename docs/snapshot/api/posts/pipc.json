@@ -1,6 +1,19 @@
 {
-  "count": 226,
+  "count": 227,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-30T12:00:26.923359+09:00",
+      "created_at": "2026-12-30T12:00:26.923359+09:00",
+      "department": "인공지능프라이버시팀",
+      "hits": "11",
+      "id": 148503,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+      "post_date": "2026-12-30",
+      "post_number": "1390",
+      "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2944,5 +2957,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 226
+  "total_count": 227
 }
