@@ -1,6 +1,19 @@
 {
-  "count": 197,
+  "count": 198,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-30T15:01:36.372318+09:00",
+      "created_at": "2026-12-30T15:01:36.372318+09:00",
+      "hits": "4",
+      "id": 144071,
+      "is_notice": "",
+      "link": "https://www.kisa.or.kr/402/form?postSeq=2673&page=1",
+      "post_date": "2026-12-30",
+      "post_number": "New",
+      "title": "한국인터넷진흥원, 중소기업 개인정보 보호 강화를 위한 업무협약 체결"
+    },
     {
       "attachment": "Yes",
       "board_type": "보도자료",
@@ -2567,5 +2580,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 197
+  "total_count": 198
 }
