@@ -1,6 +1,32 @@
 {
-  "count": 224,
+  "count": 226,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-30T10:00:26.508611+09:00",
+      "created_at": "2026-12-30T10:00:26.508611+09:00",
+      "department": "조사총괄과",
+      "hits": "12",
+      "id": 148344,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12774",
+      "post_date": "2026-12-30",
+      "post_number": "1389",
+      "title": "개인정보위, ’26년 상반기 시정조치 98% 이행 확인"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "보도자료",
+      "collected_at": "2026-12-30T10:00:26.508611+09:00",
+      "created_at": "2026-12-30T10:00:26.508611+09:00",
+      "department": "개인정보보호정책과",
+      "hits": "10",
+      "id": 148343,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12775",
+      "post_date": "2026-12-30",
+      "post_number": "1390",
+      "title": "재난 상황에서 사망자, 유족·제3자 정보의 안전한 처리기준 제시"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2918,5 +2944,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 224
+  "total_count": 226
 }
