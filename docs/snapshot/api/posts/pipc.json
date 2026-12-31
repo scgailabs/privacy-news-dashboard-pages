@@ -1,6 +1,19 @@
 {
-  "count": 230,
+  "count": 231,
   "data": [
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-31T15:46:08.798511+09:00",
+      "created_at": "2026-12-31T15:46:08.798511+09:00",
+      "department": "범정부 마이데이터추진단",
+      "hits": "1",
+      "id": 149633,
+      "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12785",
+      "post_date": "2026-12-31",
+      "post_number": "417",
+      "title": "개인정보보호위원회 개인정보관리 전문기관 지정 공고(공고 제2026-166호)"
+    },
     {
       "attachment": "Yes",
       "board_type": "공지사항",
@@ -2996,5 +3009,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "pipc",
-  "total_count": 230
+  "total_count": 231
 }
