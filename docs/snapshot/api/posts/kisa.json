@@ -1,5 +1,5 @@
 {
-  "count": 199,
+  "count": 200,
   "data": [
     {
       "attachment": "Yes",
@@ -13,6 +13,19 @@
       "post_date": "2026-12-31",
       "post_number": "New",
       "title": "한국인터넷진흥원 모바일 전자증명, ‘2026년 대국민 체감형 서비스’ 선정"
+    },
+    {
+      "attachment": "Yes",
+      "board_type": "공지사항",
+      "collected_at": "2026-12-31T14:01:25.888420+09:00",
+      "created_at": "2026-12-31T14:01:25.888420+09:00",
+      "hits": "6",
+      "id": 144801,
+      "is_notice": "O",
+      "link": "https://www.kisa.or.kr/401/form?postSeq=3823&page=1",
+      "post_date": "2026-12-30",
+      "post_number": "공지",
+      "title": "2027년 블록체인-AI·데이터 혁신선도 프로젝트 수요기관 공모 안내(~'27.2.12.(금), 14시까지)"
     },
     {
       "attachment": "Yes",
@@ -2593,5 +2606,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "kisa",
-  "total_count": 199
+  "total_count": 200
 }
