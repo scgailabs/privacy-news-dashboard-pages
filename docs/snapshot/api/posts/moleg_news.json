@@ -1,6 +1,16 @@
 {
-  "count": 74,
+  "count": 75,
   "data": [
+    {
+      "attachment": "Yes",
+      "collected_at": "2026-12-31T09:45:19.149123+09:00",
+      "created_at": "2026-12-31T09:45:19.149123+09:00",
+      "department": "자치법제지원과",
+      "id": 74441,
+      "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=162420&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
+      "post_date": "2026-12-31",
+      "title": "주민 삶에 가까운 우리지역 자치법규 현황, 국가법령정보센터에서 한눈에 확인!"
+    },
     {
       "attachment": "Yes",
       "collected_at": "2026-12-30T11:15:18.846868+09:00",
@@ -746,5 +756,5 @@
   "limit": 1000,
   "offset": 0,
   "site": "moleg_news",
-  "total_count": 74
+  "total_count": 75
 }
